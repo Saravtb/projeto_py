@@ -1,0 +1,6 @@
+# Dependências do projeto
+# O projeto principal não exige bibliotecas externas.
+# Dependências opcionais para a GUI (instale somente se for usar a interface gráfica):
+# flet>=0.9.0
+# Dependências do projeto
+# Nenhuma dependência externa necessária
